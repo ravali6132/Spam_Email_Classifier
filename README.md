@@ -1,1 +1,1 @@
-# Spam_Email_Classifier
+# spam-email-classifier
